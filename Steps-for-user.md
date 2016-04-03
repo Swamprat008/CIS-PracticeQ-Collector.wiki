@@ -29,26 +29,6 @@ Example: qz1, qz2, qz3 etc.. qz1 is Quiz 1, qz2 is Quiz 2, etc..
 Once completed, click the Stop button and then close the program.  
 On completion the program will create a .txt file and output it in your documents folder.
 
-6. Run CIS Web Quiz Automation.jar
+6. Download my other repository CIS-Quiz-Taker
 
-7. Input your cis.web username and password.
-
-///////////////////////////////////////////////////////////////////////////////////////////////////////////////  
-This will use the .txt file that was just created.  
-**NOTE you MUST type in the same .txt file name as the one just created!  
-**NOTE you MUST type in the same HTML name as was used to collect the answers.  
-Example: qz1, qz2, qz3  
-///////////////////////////////////////////////////////////////////////////////////////////////////////////////
-
-8. Click start.
-
-///////////////////////////////////////////////////////////////////////////////////////////////////////////////  
-**Recommended: stay and visually watch as CIS Web Quiz Automation.jar runs its course, as it may come upon
-a question that it has not yet encountered, and will wait 1.5 minutes for you to answer it.  
-After you answer it, BE PATIENT, it will still wait 1.5 minutes in total before continuing on with the quiz.
-
-**NOTE you can always manually open the .txt file, saved in documents and use ctr + f to find the questions
-and corresponding answers.
-
-DO NOT open the txt file while either program runs its course!!!  
-///////////////////////////////////////////////////////////////////////////////////////////////////////////////
+This next program will save you the need of having to manually search the text file and answer the questions on CISWeb.
