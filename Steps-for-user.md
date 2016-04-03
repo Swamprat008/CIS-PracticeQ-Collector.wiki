@@ -1,5 +1,3 @@
-Welcome to the CIS-PracticeQ-Collector wiki!
-
 You MUST have the Java environment installed onto your system
 
 If you do not know how to do that then you should NOT be using this system.
